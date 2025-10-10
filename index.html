@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meal Finder</title>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <div class="header-icon">
+        <img src="./accessts/icons/cutlery.png" alt="icon" class="icon-img" />
+        <h1>
+          <a href="index.html">MEAL FINDER</a>
+        </h1>
+      </div>
+      <img src="./accessts/icons/menu.png" alt="menu-icon" class="menu-icon" />
+    </header>
+    <div class="banner">
+      <div class="search-container">
+        <div>
+          <img src="./accessts/images/cat-removebg-preview.png" class="anime" />
+        </div>
+        <input
+          type="text"
+          id="search-input"
+          class="search-input"
+          placeholder="Search recipes here..."
+        />
+        <button class="search-button">🔍</button>
+      </div>
+      <div class="banner-text">
+        <h2 class="banner-text2">What are your favorite cuisines?</h2>
+        <p>PERSONALIZE YOUR EXPERIENCE</p>
+      </div>
+    </div>
+    <div class="sidebar">
+      <ul id="sidebar-categories"></ul>
+    </div>
+    <section id="home" class="categories-section">
+      <h2>CATEGORIES</h2>
+      <div class="category-grid" id="category-grid"></div>
+    </section>
+    <section id="search-results" class="meals-section" style="display: none">
+      <h2>MEALS</h2>
+      <div class="meal-grid" id="search-grid"></div>
+    </section>
+    <section id="category-details" style="display: none">
+      <button class="back-button" onclick="backToHome()">Back</button>
+      <h2 id="category-title"></h2>
+      <p id="category-description"></p>
+      <h3>MEALS</h3>
+      <div class="meal-grid" id="category-meal-grid"></div>
+    </section>
+    <section id="meal-details" style="display: none">
+      <button class="back-button" onclick="backFromDetails()">Back</button>
+      <h2 id="meal-title"></h2>
+      <img
+        id="meal-image"
+        src=""
+        alt="Meal Image"
+        style="width: 100%; max-width: 400px"
+      />
+      <p>Category: <span id="meal-category"></span></p>
+      <p>Source: <a id="meal-source" href=""></a></p>
+      <p>Tags: <span id="meal-tags"></span></p>
+      <h3>Ingredients</h3>
+      <div class="ingredients-list" id="ingredients-list"></div>
+      <h3>Measures</h3>
+      <ul id="measures-list"></ul>
+      <h3>Instructions</h3>
+      <p id="meal-instructions"></p>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
