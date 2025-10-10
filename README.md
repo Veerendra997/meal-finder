@@ -11,3 +11,13 @@ The Meal Finder Website is a simple and interactive web application that helps u
 📋 View meal details, including ingredients, instructions, and category.
 
 🖼️ Responsive design — works seamlessly on mobile and desktop.
+
+🧠 Technologies Used
+
+HTML5 – for structure
+
+CSS3 – for styling and layout
+
+JavaScript – for dynamic behavior
+
+MealDB API – to fetch meal data
